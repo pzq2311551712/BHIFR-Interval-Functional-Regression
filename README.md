@@ -88,5 +88,5 @@ This project is licensed under the **MIT License**. See the `LICENSE` file for d
 
 If you use this code or data in your research, please cite our paper:
 
-> Li, C., Pang, Z., & Dong, X. (2025). Efficient Bayesian Hierarchical Regression for Interval-Valued Functional Data. *Submitted for publication*.
+> Li, C., Pang, Z., & Dong, X. (2026). Efficient Bayesian Hierarchical Regression for Interval-Valued Functional Data. 
 
