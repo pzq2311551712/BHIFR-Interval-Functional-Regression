@@ -4,7 +4,7 @@ This repository contains the R implementation and data to reproduce the results 
 
 > **Title:** Efficient Bayesian Hierarchical Regression for Interval-Valued Functional Data
 > **Authors:** Chunjing Li, Zhenqiang Pang, Xiaogang Dong
-> **Status:** [Accepted]
+> **Status:** [Accepted at Statistics and Computing]
 
 ## 🚀 Overview
 
